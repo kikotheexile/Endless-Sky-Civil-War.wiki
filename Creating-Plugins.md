@@ -1,0 +1,1 @@
+This is a placeholder page. It later will describe what to do to create and share a plugin.
