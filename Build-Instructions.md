@@ -1,0 +1,1 @@
+This is a placeholder page for instructions on how to build Endless Sky: Stories.
