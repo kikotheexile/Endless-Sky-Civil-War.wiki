@@ -71,13 +71,13 @@ To build the program, type in `scons` and hit enter. Compiling ES on Linux is in
 
 ![](https://raw.githubusercontent.com/RestingImmortal/site-stuffs/master/esswiki/Build-Instructions/compiledreadytolaunchscons.png)
 
-Now that it is compiled, you should see something like above. To launch the game, type in `./endless-sky` and it will start up. The longest step in this whole process is just waiting as the computer works to get the program built. Luckily there is a way to make it do this somewhat faster, and that is to use the --jobs flag. To use it, type in `scons --jobs N` at the start of compiling instead of just scons. Replace N with however many cores of your computer you want to use to build it.
+Now that it is compiled, you should see something like above. To launch the game, type in `./endless-sky` and it will start up. The longest step in this whole process is just waiting as the computer works to get the program built. Luckily there is a way to make it do this somewhat faster, and that is to use the -j flag. To use it, type in `scons -j$(nproc)` at the start of compiling instead of just scons. The `$(nproc)` causes the build process to use as many cores/threads as it can. As my CPU only has two cores/threads, this will result in me using both, however if I had a Threadripper it would use all 64 cores and 128 threads. If you wish to use a smaller amount than the most possible, you can do so by just entering a smaller number than your max total.
 
 Now that I have gone over scons, I will now use **make**. This works almost exactly the same as scons, so you will have a similarly easy time here. Note that if you already compiled the game with scons, you do not need this step. Similarly, if you follow this step, you do not have to use scons.
 
 ![](https://raw.githubusercontent.com/RestingImmortal/site-stuffs/master/esswiki/Build-Instructions/makerunning.png)
 
-Just run `make` in the ES folder and you're set. That's it, you're done. All you have to do is wait now. As with scons, you can also assign more cores to it. with make it is done with the -j flag, so it would be `make -j N` with N being the core count.
+Just run `make` in the ES folder and you're set. That's it, you're done. All you have to do now is wait. As with scons, you can also assign more cores to it. With make it is done with the -j flag, so it would be `make -j$(nproc)` The `$(nproc)` causes the build process to use as many cores/threads as it can. As my CPU only has two cores/threads, this will result in me using both, however if I had a Threadripper it would use all 64 cores and 128 threads. If you wish to use a smaller amount than the most possible, you can do so by just entering a smaller number than your max total.
 
 ![](https://raw.githubusercontent.com/RestingImmortal/site-stuffs/master/esswiki/Build-Instructions/compiledandreadytolaunchmake.png)
 
