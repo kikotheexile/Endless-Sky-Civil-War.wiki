@@ -1,5 +1,9 @@
 This is an incomplete guide on how to build Endless Sky: Stories. 
 
+A commonality among all builds is obtaining a copy of the game. You can get a it by either using ["git clone,"](https://help.github.com/en/articles/cloning-a-repository) or using the repo's download button to obtain a [.ZIP archive](https://github.com/kikotheexile/Endless-Sky-Civil-War/archive/master.zip). The game's root directory, where your unzipped/`git clone`d files reside, will be your starting point for compiling the game.
+
+How you build Endless Sky will then depend on your operating system:
+
 # Windows
 
 # Mac
