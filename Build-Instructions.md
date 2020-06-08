@@ -38,6 +38,7 @@ Click on that folder once, then click and drag it to your desktop. Alternatively
 
 Now you will be getting to adding in the libraries necessary for getting ES to actually work. There are a handful of them, but luckily they are rather easy to install. In addition to that, most of them even come preinstalled. These necessary things are: 
 
+gcc \
 glew \
 hicolor-icon-theme \
 libjpeg-turbo \
@@ -45,6 +46,7 @@ libmad \
 libpng \
 make (needed for the make route) \
 openal \
+pkgconf \
 sdl2 \
 scons (needed for the scons route) 
 
@@ -53,7 +55,7 @@ To install all of them, the first step is to open up your terminal.
 ![](https://raw.githubusercontent.com/RestingImmortal/site-stuffs/master/esswiki/Build-Instructions/emptyterminal.png)
 
 From there, you can copy and paste in this command, which will install all the packages you need that you don't have installed. \
-`sudo pacman -S glew hicolor-icon-theme libjpeg-turbo libmad libpng make openal sdl2 scons`
+`sudo pacman -S gcc glew hicolor-icon-theme libjpeg-turbo libmad libpng make openal pkgconf sdl2 scons`
 
 Once you have pasted it in and gave your password, confirm the install by pressing y and then enter.
 
